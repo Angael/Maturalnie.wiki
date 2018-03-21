@@ -1,0 +1,1 @@
+Tu zostanie umieszczona analiza procesu implementacji aplikacji na wielu serwerach. Zostanie to zrobione po opublikowaniu aplikacji w Maju 2018.

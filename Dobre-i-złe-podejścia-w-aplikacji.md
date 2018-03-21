@@ -1,0 +1,1 @@
+Tutaj przedstawię złe i dobre podejścia, które zastosowałem przy projektowaniu tej aplikacji, a także w jaki sposób można by rozwinąć tą aplikację.

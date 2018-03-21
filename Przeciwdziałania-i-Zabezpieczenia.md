@@ -1,0 +1,1 @@
+Tutaj informacje o: Zabezpieczaniu haseł, odgraniczeniu bazy danych od klienta, blokadzie wysyłania błędów do klienta i potencjalnym certyfikacie SSL

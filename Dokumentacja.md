@@ -1,9 +1,9 @@
 # Dokumentacja Projektu Maturalnie Krzysztofa Widackiego.  
 
 ## Aplikacja pozwala na:  
-*Tworzenie bezpiecznych kont użytkowników i logowanie się na nie
-*Tworzenie postów z obrazkami i inną zawartością tekstową
-*Przeglądanie tych postów i sortowanie ich po ich tagach
+* Tworzenie bezpiecznych kont użytkowników i logowanie się na nie
+* Tworzenie postów z obrazkami i inną zawartością tekstową
+* Przeglądanie tych postów i sortowanie ich po ich tagach
 
 ## Struktura:  
 Główny skrypt to /main.js  
@@ -126,4 +126,23 @@ Skrypt zawierający same funkcje pomocnicze, używane w skrypcie /lib/routerLogi
   
 `encryptPassword` i `decryptPassword` są funkcjami które w przyszłości pozwalałyby na enkrypcję danych użytkownika i ich dekrypcję. Nie nadają się do zabezpieczania haseł w bazie danych, bo administrator systemu nie powinien móc odkryć jakich haseł używają jego użytkownicy.
 
-`hashPassword(password)` haszuje hasło podane w argumencie algorytmem sha256. Jest to przydatne w zabezpieczniu haseł, bo z haszu nie da się wyciągnąć w rozsądnym czasie zakodowanego hasła.
+`hashPassword(password)` haszuje hasło podane w argumencie algorytmem sha256. Jest to przydatne w zabezpieczniu haseł, bo z haszu nie da się wyciągnąć w rozsądnym czasie zakodowanego hasła.  
+  
+## Skrypty javascript klienta:  
+### /public/layout.js
+Główny skrypt klienta, który pozwala na nawigację bez odświeżania strony, a także logowanie się i wylogowywanie się z tej strony. Zawiera on również pomocniczą funkcję `toast` która wywołuje powiadomienie na stronie w dolnym prawym rogu przeglądarki.  
+  
+### /public/createPostTools.js
+Skrypt obsługujący stronę z tworzeniem postów. Pozwala on na wysyłanie postów do systemu po ich poprzednim sformatowaniu na JSON, by zmniejszyć wielkość żądania.  
+  
+### /public/postAjax.js
+Skrypt obsługujący stronę "Explore", który wczytuje posty przesłane przez użytkowników i pilnuje ilości pokazanych na stronie postów.
+  
+### /public/postSelectedAjax.js
+Skrypt który wczytuje wskazany post, wraz z jego całą zawartością, a nie tylko jego podgląd.  
+  
+### /public/tagSystem.js
+Funkcję pomocnicze na stronie z tworzeniem postów. Skrypt pozwala na dodawanie tagów w polu tekstowym i klikanie ich na podglądzie by je usunąć. Zawiera także funkcję dynamicznie renderującą listę tagów na podglądzie.  
+  
+### /public/uploadImageTools.js
+Skrypt przeznaczony do pomocy w przyszłej implementacji przesyłania plików do aplikacji.

@@ -5,12 +5,12 @@
 *Tworzenie postów z obrazkami i inną zawartością tekstową
 *Przeglądanie tych postów i sortowanie ich po ich tagach
 
-## Struktura:
+## Struktura:  
 Główny skrypt to /main.js  
-W folderze /lib/ znajdują się pozostałe skrypty napisane przeze mnie, które wykonują się na serwerze.
-W folderze /paths/ znajdują się układy stron, które są wysyłane przez skrypt /lib/routerLogic.js
-W folderze /public/ są wszystkie skrypty wykonywane po stronie klienta i arkusze stylów potrzebne na większości stron.
-## Skrypty node.js:
+W folderze /lib/ znajdują się pozostałe skrypty napisane przeze mnie, które wykonują się na serwerze.  
+W folderze /paths/ znajdują się układy stron, które są wysyłane przez skrypt /lib/routerLogic.js  
+W folderze /public/ są wszystkie skrypty wykonywane po stronie klienta i arkusze stylów potrzebne na większości stron.  
+## Skrypty node.js:  
 ### /main.js  
 Główny punkt aplikacji, który łączy wszystkie inne, i to od niego włącza się tą aplikację poprzez polecenie  
 `node main.js`  
